@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "Nach dem gleichnamigen Buch"
 requires-python = ">=3.14"
 dependencies = [
-    "numpy>=2.5.3",
-    "torch>=2.14.0",
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
 ]
 
 [dependency-groups]
